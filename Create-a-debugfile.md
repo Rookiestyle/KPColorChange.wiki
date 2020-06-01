@@ -17,8 +17,8 @@ You can either provide the plugins' names you want to have debugfiles created fo
 
 
 Example: `KeePass.exe -debugplugin:kpcolorchange`\
-This will activate debugmode for *KPColorChange
-Example: `KeePass.exe -debugplugin:earlyupdatecheck,plugin3`\
+This will activate debugmode for *KPColorChange*\
+Example: `KeePass.exe -debugplugin:kpcolorchange,plugin3`\
 This will activate debugmode for the plugins named *KPColorChange* and *plugin3*
 
 Example: `KeePass.exe -debugplugin:all`\
